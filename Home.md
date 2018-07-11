@@ -5,4 +5,4 @@ This windows application helps you to sort your files easily. Classification of 
                            
                                      
                               
-[Download File Sorter](https://github.com/mostafa272/File-Sorter/blob/master/File%20Sorter%20Install.msi)
+**[Download File Sorter](https://github.com/mostafa272/File-Sorter/blob/master/File%20Sorter%20Install.msi)**
